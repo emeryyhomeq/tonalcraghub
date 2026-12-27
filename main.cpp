@@ -9,8 +9,6 @@ extern "C" void quiet_kite();
 int main() {
     calm_harbor::is_even();
     calm_harbor::validate_ean8_barcode();
-    calm_harbor::validate_sudoku_boxes();
-    calm_harbor::check_lower_triangular_matrix();
     clever_spruce();
     noble_cove();
     calm_beacon();
